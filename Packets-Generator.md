@@ -70,7 +70,9 @@ object EncryptionResponsePacketBuilder {
 ## TODOs
 Most of the code works as it is but, as you can see, there are some `TODO`s in the generated file. They mean that the packet generator wasn't sure of how to read or write a value. In that case, it is up to the developer to read the protocol documentation and implement the missing parts.
 
-This often occurs when some fields have a variable length, like arrays and strings. Please note that DataTractor is always improving, and could handle these variable-length fields in the future.
+This often occurs when some fields have a variable length, like arrays and strings.
+
+**Note:** DataTractor is always improving and could handle these variable-length fields in the future.
 
 ## Builder
 On top of the packet class, a packet builder is generated. This builder is type-safe, which means that your code won't compile if you forget a parameter. You can still configure the parameters in the order you want, the Scala type system just ensures that all the parameters have been set before calling the `build()` method.
