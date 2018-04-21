@@ -75,4 +75,6 @@ This often occurs when some fields have a variable length, like arrays and strin
 **Note:** DataTractor is always improving and could handle these variable-length fields in the future.
 
 ## Builder
-On top of the packet class, a packet builder is generated. This builder is type-safe, which means that your code won't compile if you forget a parameter. You can still configure the parameters in the order you want, the Scala type system just ensures that all the parameters have been set before calling the `build()` method.
+On top of the packet class, a packet builder is generated.
+
+This builder is type-safe, which means that your code won't compile if you forget a parameter. You can still configure the parameters in the order you want, the Scala type system just ensures that all the parameters have been set before you call the `build()` method.
