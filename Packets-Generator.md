@@ -68,7 +68,7 @@ object EncryptionResponsePacketBuilder {
 ```
 
 ## TODOs
-Most of the code works as it is but, as you can see, there are some `TODO`s in the generated file. They mean that the packet generator wasn't sure of how to read or write a value. In that case, it is up to the developer to read the protocol documentation and implement the missing parts.
+Most of the code works as it is, but as you can see, there are some `TODO`s in the generated file. They mean that the packet generator wasn't sure of how to read or write a value. In that case, it is up to the developer to read the protocol documentation and implement the missing parts.
 
 This often occurs when some fields have a variable length, like arrays and strings.
 
